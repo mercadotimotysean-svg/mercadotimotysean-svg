@@ -1,33 +1,65 @@
-# Project Title
+<!-- ============================================================
+     TEMPLATE 1 — MINIMAL
+     Clean and professional. Great for beginners.
+     Replace everything inside [ ] with your own info.
+     ============================================================ -->
 
-A short, 1-2 sentence summary of what this project does.
+# Hi, I'm Mercado, Timoty Sean M. 👋
 
-## Table of Contents
+<!-- One-liner about who you are. Keep it short and genuine. -->
+I'm a 3rd-year CS student at Angeles University, passionate about
+[your interest, e.g. web development / AI / mobile apps].
 
-- [Description](#description)
-- [Installation](#installation)
-- [Usage](#usage)
-- [Features](#features)
-- [Contributing](#contributing)
-- [License](#license)
+---
 
-## Description
+<!-- ABOUT SECTION
+     Write 2–3 sentences. What do you study? What do you love building?
+     You can also mention hobbies — it makes your profile feel human. -->
+## About me
 
-Provide a detailed explanation of the project's purpose and how it solves a specific problem.
+- 🎓 Studying Computer Studies at Angeles University
+- 💻 Currently learning [language or framework]
+- 🌱 Building my first [type of project]
+- ⚡ Fun fact: [something interesting about you]
 
-## Installation
+---
 
-Step-by-step instructions to get the project running locally.
+<!-- SKILLS SECTION
+     List languages/tools you actually know or are learning.
+     Use shields.io badges or just plain text — both look great. -->
+## Skills
 
-```bash
-# Clone the repository
-git clone https://github.com
+![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 
-# Navigate to the project directory
-cd project-name
+<!-- Add or remove badges. Format: ![Label](URL)
+     Generate your own at: https://shields.io            -->
 
-# Install dependencies
-npm install  # or pip install -r requirements.txt
-```
-# mercadotimotysean-svg
-# mercadotimotysean-svg
+---
+
+<!-- PROJECTS SECTION
+     Highlight 1–3 projects you're proud of.
+     Link to the repo or a live demo if you have one. -->
+## Projects
+
+| Project | Description | Tech |
+|---------|-------------|------|
+| [Project Name](https://github.com/yourusername/repo) | What it does in one line | Python, Flask |
+| [Project Name](https://github.com/yourusername/repo) | What it does in one line | HTML, JS |
+
+---
+
+<!-- CONTACT SECTION
+     Only include links you actually want people to use. -->
+## Let's connect
+
+- 📧 [mercado.timotysean@student.auf.edu.ph]
+- 💼 [LinkedIn](https://linkedin.com/in/yourprofile)
+
+<!-- ============================================================
+     TIP: After editing, go to github.com/[yourusername]/[yourusername]
+     Create a new repo with the SAME name as your username,
+     add this file as README.md, and it will show on your profile!
+     ============================================================ -->
